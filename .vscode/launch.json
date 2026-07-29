@@ -1,0 +1,93 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - mekanism_large_gauge_dropper",
+        "order": 0
+      },
+      "projectName": "mekanism_large_gauge_dropper",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dmekanism_large_gauge_dropper%%C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Data",
+      "presentation": {
+        "group": "Mod Development - mekanism_large_gauge_dropper",
+        "order": 1
+      },
+      "projectName": "mekanism_large_gauge_dropper",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\dataRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dmekanism_large_gauge_dropper%%C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "GameTestServer",
+      "presentation": {
+        "group": "Mod Development - mekanism_large_gauge_dropper",
+        "order": 2
+      },
+      "projectName": "mekanism_large_gauge_dropper",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\gameTestServerRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\gameTestServerRunVmArgs.txt",
+        "-Dfml.modFolders\u003dmekanism_large_gauge_dropper%%C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - mekanism_large_gauge_dropper",
+        "order": 3
+      },
+      "projectName": "mekanism_large_gauge_dropper",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dmekanism_large_gauge_dropper%%C:\\Users\\user\\Documents\\TR\\mod_develop\\mekanism_large_gauge_dropper\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 MIT License
 
-Copyright (c) [2026] [Takenokoshi]
+Copyright (c) 2023 NeoForged project
+
+This license applies to the template files as supplied by github.com/NeoForged/MDK
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,12 +22,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-This project references and/or is inspired by the following Minecraft mods:
-
-- Mekanism(https://github.com/mekanism/Mekanism) - MIT
-
-These projects are not included in this repository unless explicitly stated.
-All rights to their respective content belong to their original authors.
-
-This project is not affiliated with or endorsed by the authors of the above mods.
